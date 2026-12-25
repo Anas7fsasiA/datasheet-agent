@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+.idea/
+data/*
+!data/truth/
+scan_test.pdf
+structure.txt

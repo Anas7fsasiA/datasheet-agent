@@ -1,0 +1,12 @@
+{
+  "supply_voltage_min": 1.8,
+  "supply_voltage_max": 3.3,
+  "max_clock_frequency": 133,
+  "flash_memory": null,
+  "sram": 264,
+  "eeprom": null,
+  "operating_temp_min": -40,
+  "operating_temp_max": 85,
+  "gpio_count": 30,
+  "adc_resolution": 12
+}

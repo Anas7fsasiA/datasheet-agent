@@ -1,0 +1,12 @@
+anthropic==2.13.0
+docling==2.152.0
+google-genai==3.6.1
+langgraph==1.2.24
+openpyxl==3.1.5
+pandas==3.1.1
+pillow==13.0.0
+pydantic==2.14.4
+pymupdf==2.1
+python-dotenv==1.2.4
+requests==2.34.2
+streamlit==1.67.0

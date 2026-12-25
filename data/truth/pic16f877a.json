@@ -1,0 +1,11 @@
+{
+  "supply_voltage_min": 4.0,
+  "supply_voltage_max": 5.5,
+  "max_clock_frequency": 20,
+  "flash_memory": 14,
+  "sram": 0.359375,
+  "eeprom": 0.25,
+  "operating_temp_min": -40,
+  "operating_temp_max": 85,
+  "adc_resolution": 10
+}
